@@ -1,3 +1,9 @@
+<p align="center">
+  <img src="./assets/profile-banner.png"
+       width="100%"
+       alt="Unnita Chatterjee - Developer">
+</p>
+
 # UNNITA CHATTERJEE
 
 ### Building ideas into experiences.
