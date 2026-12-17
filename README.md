@@ -1,146 +1,84 @@
+<img src="./assets/banner.svg" width="100%" alt="Unnita Chatterjee: Developer, AI Enthusiast, Lifelong Learner"/>
+
 <p align="center">
-  <img src="./assets/profile-banner.png"
-       width="100%"
-       alt="Unnita Chatterjee - Developer">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=900&color=22D3EE&center=true&vCenter=true&width=620&lines=Building+things+that+solve+real+problems;Exploring+ML+%2F+Deep+Learning+%2F+RAG;Next+stop%3A+AI+Engineering+%E2%9A%A1" alt="Typing intro"/>
 </p>
 
-# UNNITA CHATTERJEE
-
-### Building ideas into experiences.
-
-**Developer · AI Enthusiast · Lifelong Learner**
-
-Exploring technology, building meaningful projects, and turning curiosity into practical solutions.
-
-[LinkedIn](https://www.linkedin.com/in/unnitachatterjee/) · [Email](mailto:unnitachatterjee2005@gmail.com) · [GitHub](https://github.com/unnitacodes)
-
----
-
-## A LITTLE ABOUT ME
-
-Hello! I'm Unnita, a developer who enjoys experimenting with technology, exploring new ideas, and building things that solve real-world problems.
-
-My journey began with web development, where I developed an interest in creating interactive and user-friendly digital experiences. I'm now expanding my knowledge into Artificial Intelligence and exploring how intelligent systems can be built and applied.
-
-I believe in learning by building, staying curious, and continuously challenging myself to explore beyond what I already know.
-
----
-
-## AREAS OF INTEREST
-
-**01 — Web Development**
-
-Building interactive digital experiences and exploring frontend technologies, user interfaces, and application development.
-
-**02 — Artificial Intelligence**
-
-Exploring the foundations of intelligent systems, machine learning, and deep learning.
-
-**03 — AI Applications & Engineering**
-
-Interested in building practical AI-powered applications, connecting models with real-world data, and developing intelligent workflows.
-
----
-
-## CURRENTLY EXPLORING
-
-My current learning journey is focused on understanding AI from its foundations to practical applications.
-
-| AREA | FOCUS |
-|:--|:--|
-| Machine Learning | Algorithms, models, and practical applications |
-| Deep Learning | Neural networks and deep learning concepts |
-| RAG | Retrieval-Augmented Generation and knowledge-based AI systems |
-| AI Engineering | My next learning direction: building and integrating AI-powered applications |
-
-*Learning, experimenting, and building one step at a time.*
-
----
-
-## SELECTED PROJECTS
-
-*A collection of ideas turned into working projects.*
-
-### 01 — Veritas: Financial Statement Fraud Risk Scorer
-
-**Making financial fraud risk analysis more explainable.**
-
-An explainable machine learning system that analyzes public companies' financial statements and identifies potential earnings-manipulation risk. Built using SEC financial data, Beneish M-Score features, XGBoost, and SHAP explainability.
-
-`Python` `Machine Learning` `XGBoost` `SHAP` `SEC EDGAR` `Streamlit`
-
-[Explore Repository](https://github.com/unnitacodes/fraud-risk-scorer) · [Live Demo](https://fraud-risk-scorer-jip2iu8gi925c4rn7qh8ap.streamlit.app)
-
----
-
-## COLLABORATIVE & HACKATHON WORK
-
-### 02 — MCX Gold Intelligence
-
-**Exploring commodity analytics and anomaly detection.**
-
-A commodity derivatives intelligence project focused on relative-value analysis of MCX gold futures, statistical anomaly scoring, signal evaluation, and backtesting.
-
-`Python` `FastAPI` `React` `TypeScript` `Statistical Analysis`
-
-[Explore Repository](https://github.com/unnitacodes/GoldMCX)
-
-### 03 — Bolo Sahayak | Wisprflow Hackathon
-
-**Making digital assistance more accessible through voice.**
-
-A multilingual, voice-first assistant designed for Bengali, Hindi, English, and code-mixed users, with intelligent request routing and demo-safe portal interactions.
-
-`Python` `React` `TypeScript` `FastAPI` `Voice AI`
-
-[Explore Repository](https://github.com/unnitacodes/Wisprflow-Hackathon)
-
-### 04 — Visual Task Factory
-
-**Exploring visual reasoning and multimodal AI evaluation.**
-
-A chart-forensics project that generates synthetic chart images, creates questions and reference answers, and evaluates visual reasoning through controlled experiments.
-
-`Python` `React` `TypeScript` `FastAPI` `Multimodal AI`
-
-[Explore Repository](https://github.com/unnitacodes/Visual-Task-Factory)
-
----
-
-## TECHNOLOGY & TOOLS
-
-**Programming Languages**
-
-`Python` `JavaScript` `C` `C++`
-
-**Web Development**
-
-`React` `HTML` `CSS` `Tailwind CSS` `Framer Motion`
-
-**AI & Machine Learning — Learning**
-
-`Machine Learning` `Deep Learning` `RAG` `AI Engineering`
-
-**Tools**
-
-`Git` `GitHub` `VS Code` `Streamlit` `UiPath`
-
----
-
-## BEYOND TECHNOLOGY
-
-Outside of coding, I enjoy photography, painting, reading, travelling, and exploring different cultures.
-
-I find inspiration in creativity, curiosity, and the opportunity to learn something new.
-
----
-
-## LET'S CONNECT
-
-Always excited to exchange ideas, collaborate on interesting projects, and explore new opportunities.
-
-[LinkedIn](https://www.linkedin.com/in/unnitachatterjee/) · [Email](mailto:unnitachatterjee2005@gmail.com) · [GitHub](https://github.com/unnitacodes)
-
----
-
-*Designed with curiosity. Built with intention.*
+<p align="center">
+  <a href="https://www.linkedin.com/in/unnitachatterjee/"><img src="https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=inspire&logoColor=22D3EE&labelColor=0d1117" alt="LinkedIn"/></a>
+  <a href="mailto:unnitachatterjee2005@gmail.com"><img src="https://img.shields.io/badge/Email-0d1117?style=for-the-badge&logo=gmail&logoColor=A78BFA&labelColor=0d1117" alt="Email"/></a>
+  <a href="https://github.com/unnitacodes"><img src="https://img.shields.io/badge/GitHub-0d1117?style=for-the-badge&logo=github&logoColor=ffffff&labelColor=0d1117" alt="GitHub"/></a>
+</p>
+
+## ⚡ About Me
+
+```yaml
+name      : Unnita Chatterjee
+journey   : Web Development ➜ Artificial Intelligence
+exploring : [ Machine Learning, Deep Learning, RAG ]
+next      : AI Engineering
+offline   : [ photography, painting, reading, travelling, cultures ]
+motto     : learn by building, stay curious
+```
+
+## 🧬 Focus Areas
+
+| `01` Web Development | `02` Artificial Intelligence | `03` AI Engineering |
+|:--:|:--:|:--:|
+| Interactive interfaces and apps | ML, deep learning, intelligent systems | AI apps, real-world data, smart workflows |
+
+## 🛠️ Tech Stack
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,js,ts,c,cpp,react,html,css,tailwind,fastapi,git,github,vscode&perline=7&theme=dark" alt="Tech stack"/>
+</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Framer_Motion-0d1117?style=for-the-badge&logo=framer&logoColor=22D3EE&labelColor=0d1117" alt="Framer Motion"/>
+  <img src="https://img.shields.io/badge/Streamlit-0d1117?style=for-the-badge&logo=streamlit&logoColor=A78BFA&labelColor=0d1117" alt="Streamlit"/>
+  <img src="https://img.shields.io/badge/UiPath-0d1117?style=for-the-badge&logo=uipath&logoColor=22D3EE&labelColor=0d1117" alt="UiPath"/>
+</p>
+
+## 🚀 Projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<h3>🔍 <a href="https://github.com/unnitacodes/fraud-risk-scorer">Veritas</a></h3>
+<p>Explainable financial statement fraud risk scorer built on SEC data and Beneish M-Score features.</p>
+<p><code>XGBoost</code> <code>SHAP</code> <code>Streamlit</code></p>
+<a href="https://fraud-risk-scorer-jip2iu8gi925c4rn7qh8ap.streamlit.app">▶ Live Demo</a>
+</td>
+<td width="50%" valign="top">
+<h3>📈 <a href="https://github.com/unnitacodes/GoldMCX">MCX Gold Intelligence</a></h3>
+<p>Collaborative project: relative-value analysis, anomaly scoring and backtesting for gold futures.</p>
+<p><code>FastAPI</code> <code>React</code> <code>TypeScript</code></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3>🎙️ <a href="https://github.com/unnitacodes/Wisprflow-Hackathon">Bolo Sahayak</a></h3>
+<p>Wisprflow Hackathon: voice-first assistant for Bengali, Hindi, English and code-mixed users.</p>
+<p><code>Voice AI</code> <code>React</code> <code>FastAPI</code></p>
+</td>
+<td width="50%" valign="top">
+<h3>📊 <a href="https://github.com/unnitacodes/Visual-Task-Factory">Visual Task Factory</a></h3>
+<p>Collaborative project: synthetic chart generation and visual reasoning evaluation.</p>
+<p><code>Multimodal AI</code> <code>Python</code> <code>React</code></p>
+</td>
+</tr>
+</table>
+
+## 📡 GitHub Analytics
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=unnitacodes&theme=tokyonight" width="100%" alt="Profile summary"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=unnitacodes&theme=tokyonight" width="32%" alt="Repos per language"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=unnitacodes&theme=tokyonight" width="32%" alt="Commit languages"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=unnitacodes&theme=tokyonight" width="32%" alt="Stats"/>
+</p>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=unnitacodes&theme=tokyonight&hide_border=true" alt="Streak"/>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=unnitacodes&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Activity graph"/>
+</p>
+
+<img src="./assets/footer.svg" width="100%" alt="Designed with curiosity. Built with intention."/>
